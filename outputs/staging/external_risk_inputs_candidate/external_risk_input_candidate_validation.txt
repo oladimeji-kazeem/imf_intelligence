@@ -1,0 +1,45 @@
+EUROPE EXTERNAL RISK INPUT CANDIDATE VALIDATION
+===============================================
+Input: outputs\staging\modelling_datasets_candidate\europe_historical_panel_candidate.csv
+Input SHA256: 7a9cf085e2ef867557e4906542a51039fa517e4fa5240d7a8d6b2976ac41a038
+Input rows: 10114
+Target panel rows: 2757
+Countries: 20
+Indicators: 3
+Country-indicator pairs: 60
+Numeric observations: 2672
+Missing observations: 85
+
+INDICATOR COUNTS:
+BCA_NGDPD: 919 records; 904 numeric; 15 missing
+TM_RPCH: 919 records; 884 numeric; 35 missing
+TX_RPCH: 919 records; 884 numeric; 35 missing
+
+COMMON PERIOD:
+Period: 2020-2024
+Records: 300
+Numeric observations: 300
+Balanced numeric coverage: PASS
+
+CLASSIFICATION AND PROVENANCE QUALIFICATIONS:
+Rows are classified at_or_before_latest_actual using the
+country-indicator latest-actual cutoff.
+This cutoff classification does not independently verify
+that every observation is an actual.
+Historical source category is institutional metadata, not
+observation-level provenance.
+Country update date is country-level metadata, not an
+observation-level revision date.
+Current account balance is not a complete measure of
+external financing vulnerability.
+Exports/imports volume growth are not trade values or levels.
+No imputation has been applied to missing observations.
+
+WRITTEN OUTPUTS:
+europe_external_risk_input_panel_candidate.csv: 2757 rows
+europe_external_risk_country_coverage_candidate.csv: 60 rows
+europe_external_risk_missingness_candidate.csv: 3 rows
+europe_external_risk_common_period_coverage_candidate.csv: 3 rows
+
+All candidate CSV outputs passed full readback comparison.
+PRODUCTION DATASETS, SCRIPTS AND REPORTS WERE NOT MODIFIED.

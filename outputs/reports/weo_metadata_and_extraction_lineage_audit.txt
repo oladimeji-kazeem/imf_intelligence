@@ -1,0 +1,269 @@
+============================================================================
+IMF ECONOMIC INTELLIGENCE LAB
+WEO METADATA AND EXTRACTION LINEAGE AUDIT
+============================================================================
+
+1. SOURCE IDENTITY
+Workbook: WEOOct2026all.xlsx
+SHA-256: 2aa4f70a05931197b41ed7e0202dc56eee8d816858ac14521e4f8f5dbc38696c
+Vintage: October 2026
+Worksheet: Countries
+[PASS] Workbook SHA-256: Expected 2aa4f70a05931197b41ed7e0202dc56eee8d816858ac14521e4f8f5dbc38696c; observed 2aa4f70a05931197b41ed7e0202dc56eee8d816858ac14521e4f8f5dbc38696c
+[PASS] Configured workbook: WEOOct2026all.xlsx
+[PASS] Configured vintage: October 2026
+[PASS] Configured worksheet: Countries
+[PASS] Country universe: 20 countries; exact membership=True
+[PASS] Indicator universe: 11 indicators; exact membership=True
+[PASS] Unique configured WEO codes: 11 unique codes
+[PASS] Configured transformations: All are None
+
+2. SOURCE WORKBOOK STRUCTURE
+Rows: 8,668
+Columns: 86
+Annual columns: 52
+Year range: 1980–2031
+[PASS] Source year coverage: 52 years; expected 1980–2031
+[PASS] Source country-indicator uniqueness: 0 duplicate source rows
+[PASS] Source country-indicator coverage: 220 rows; 220 unique pairs
+
+3. SOURCE METADATA AND PROVENANCE
+
+real_gdp_growth (NGDP_RPCH)
+  Source descriptor: ['Gross domestic product (GDP), Constant prices, Percent change']
+  Config description: GDP growth at constant prices
+  Source units: ['Percent']
+  Config unit: Percent
+  Source scales: ['Units']
+  Config scale: Units
+[WARNING] Configured description differs from source: NGDP_RPCH: Configured description is an analyst mapping; source descriptor=['Gross domestic product (GDP), Constant prices, Percent change']
+
+nominal_gdp_local (NGDP)
+  Source descriptor: ['Gross domestic product (GDP), Current prices, Domestic currency']
+  Config description: GDP at current prices
+  Source units: ['Domestic currency']
+  Config unit: Domestic currency
+  Source scales: ['Billions']
+  Config scale: Billions
+[WARNING] Configured description differs from source: NGDP: Configured description is an analyst mapping; source descriptor=['Gross domestic product (GDP), Current prices, Domestic currency']
+
+nominal_gdp_usd (NGDPD)
+  Source descriptor: ['Gross domestic product (GDP), Current prices, US dollar']
+  Config description: GDP at current prices
+  Source units: ['US dollar']
+  Config unit: US dollars
+  Source scales: ['Billions']
+  Config scale: Billions
+[WARNING] Configured description differs from source: NGDPD: Configured description is an analyst mapping; source descriptor=['Gross domestic product (GDP), Current prices, US dollar']
+[WARNING] NGDPD unit wording: Source says US dollar; configuration says US dollars.
+
+inflation (PCPIPCH)
+  Source descriptor: ['All Items, Consumer price index (CPI), Period average, percent change']
+  Config description: Consumer price index, period average
+  Source units: ['Percent']
+  Config unit: Percent
+  Source scales: ['Units']
+  Config scale: Units
+[WARNING] Configured description differs from source: PCPIPCH: Configured description is an analyst mapping; source descriptor=['All Items, Consumer price index (CPI), Period average, percent change']
+
+government_debt (GGXWDG_NGDP)
+  Source descriptor: ['Gross debt, General government, Percent of GDP']
+  Config description: General government gross debt
+  Source units: ['Percent']
+  Config unit: Percent of GDP
+  Source scales: ['Units']
+  Config scale: Units
+[WARNING] Configured description differs from source: GGXWDG_NGDP: Configured description is an analyst mapping; source descriptor=['Gross debt, General government, Percent of GDP']
+[WARNING] Ratio unit interpretation: GGXWDG_NGDP: Configured Percent of GDP is an interpretation; it is not the literal source Units field.
+
+fiscal_balance (GGXCNL_NGDP)
+  Source descriptor: ['Net lending (+) / net borrowing (-), General government, Percent of GDP']
+  Config description: General government net lending or borrowing
+  Source units: ['Percent']
+  Config unit: Percent of GDP
+  Source scales: ['Units']
+  Config scale: Units
+[WARNING] Configured description differs from source: GGXCNL_NGDP: Configured description is an analyst mapping; source descriptor=['Net lending (+) / net borrowing (-), General government, Percent of GDP']
+[WARNING] Ratio unit interpretation: GGXCNL_NGDP: Configured Percent of GDP is an interpretation; it is not the literal source Units field.
+
+primary_balance (GGXONLB_NGDP)
+  Source descriptor: ['Primary net lending (+) / net borrowing (-), General government, Percent of GDP']
+  Config description: Primary net lending or borrowing
+  Source units: ['Percent']
+  Config unit: Percent of GDP
+  Source scales: ['Units']
+  Config scale: Units
+[WARNING] Configured description differs from source: GGXONLB_NGDP: Configured description is an analyst mapping; source descriptor=['Primary net lending (+) / net borrowing (-), General government, Percent of GDP']
+[WARNING] Ratio unit interpretation: GGXONLB_NGDP: Configured Percent of GDP is an interpretation; it is not the literal source Units field.
+
+unemployment (LUR)
+  Source descriptor: ['Unemployment rate']
+  Config description: Unemployment rate
+  Source units: []
+  Config unit: Percent
+  Source scales: ['Units']
+  Config scale: Units
+[WARNING] Blank source units: LUR: 20
+[WARNING] LUR unit provenance: Source Units is blank; configured Percent is an analyst-supplied interpretation.
+
+current_account (BCA_NGDPD)
+  Source descriptor: ['Current account balance (credit less debit), Percent of GDP']
+  Config description: Current account balance
+  Source units: ['Percent']
+  Config unit: Percent of GDP
+  Source scales: ['Units']
+  Config scale: Units
+[WARNING] Configured description differs from source: BCA_NGDPD: Configured description is an analyst mapping; source descriptor=['Current account balance (credit less debit), Percent of GDP']
+[WARNING] Ratio unit interpretation: BCA_NGDPD: Configured Percent of GDP is an interpretation; it is not the literal source Units field.
+
+exports_volume_growth (TX_RPCH)
+  Source descriptor: ['Exports of goods and services, Volume, Free on board (FOB), Percent change']
+  Config description: Exports of goods and services, volume
+  Source units: ['Percent']
+  Config unit: Percent
+  Source scales: ['Units']
+  Config scale: Units
+[WARNING] Configured description differs from source: TX_RPCH: Configured description is an analyst mapping; source descriptor=['Exports of goods and services, Volume, Free on board (FOB), Percent change']
+
+imports_volume_growth (TM_RPCH)
+  Source descriptor: ['Imports of goods and services, Volume, Cost insurance freight (CIF), Percent change']
+  Config description: Imports of goods and services, volume
+  Source units: ['Percent']
+  Config unit: Percent
+  Source scales: ['Units']
+  Config scale: Units
+[WARNING] Configured description differs from source: TM_RPCH: Configured description is an analyst mapping; source descriptor=['Imports of goods and services, Volume, Cost insurance freight (CIF), Percent change']
+
+4. PROCESSED DATASET STRUCTURE
+Rows: 11,440
+Countries: 20
+Indicators: 11
+Years: 1980–2031
+[PASS] Processed key uniqueness: 0 duplicate keys
+[PASS] Processed row count: Expected 11,440; observed 11,440
+[PASS] Processed country universe: 20 countries
+[PASS] Processed indicator universe: 11 codes
+[PASS] Processed year universe: 52 years
+
+5. PROCESSED METADATA AGAINST YAML
+[PASS] Processed metadata matches YAML: 0 mismatches
+
+6. SOURCE-TO-PROCESSED RECONCILIATION
+Expected source cells: 11,440
+Matched keys: 11,440
+Missing output keys: 0
+Extra output keys: 0
+Raw-equivalence matches: 11,440
+Raw-equivalence mismatches: 0
+Numeric matches: 11,440
+Numeric mismatches: 0
+Blank source cells: 574
+Non-numeric source cells: 0
+Numeric source cells: 10,866
+Unexpected coercion anomalies: 0
+[PASS] Source/output key reconciliation: Missing=0; extra=0
+[PASS] Raw source value equivalence: 11,440 matches; 0 mismatches
+[PASS] Numeric value reconciliation: 11,440 matches; 0 mismatches
+[PASS] Non-numeric coercion behaviour: 0 unexpected anomalies
+
+7. MISSINGNESS PROFILE
+Missing numeric values: 574 / 11,440
+Missing percentage: 5.0175%
+
+Missing by indicator:
+  current_account: 15
+  exports_volume_growth: 35
+  fiscal_balance: 106
+  government_debt: 152
+  imports_volume_growth: 35
+  inflation: 19
+  nominal_gdp_local: 15
+  nominal_gdp_usd: 15
+  primary_balance: 130
+  real_gdp_growth: 17
+  unemployment: 35
+
+Missing by country:
+  AUT: 24
+  BEL: 0
+  CHE: 16
+  CZE: 169
+  DEU: 33
+  DNK: 12
+  ESP: 0
+  FIN: 0
+  FRA: 0
+  GBR: 0
+  GRC: 8
+  HUN: 47
+  IRL: 50
+  ITA: 24
+  NLD: 20
+  NOR: 0
+  POL: 88
+  PRT: 22
+  ROU: 46
+  SWE: 15
+
+Missing by year:
+  1980: 55
+  1981: 47
+  1982: 47
+  1983: 45
+  1984: 45
+  1985: 43
+  1986: 42
+  1987: 41
+  1988: 34
+  1989: 34
+  1990: 30
+  1991: 26
+  1992: 25
+  1993: 24
+  1994: 24
+  1995: 7
+  1996: 1
+  1997: 1
+  1998: 1
+  1999: 1
+  2014: 1
+
+Missingness is descriptive. This audit does not establish whether missing observations are random, structural, or economically insignificant.
+
+8. FINAL AUDIT SUMMARY
+----------------------------------------------------------------------------
+PASS: Workbook SHA-256 — Expected 2aa4f70a05931197b41ed7e0202dc56eee8d816858ac14521e4f8f5dbc38696c; observed 2aa4f70a05931197b41ed7e0202dc56eee8d816858ac14521e4f8f5dbc38696c
+PASS: Configured workbook — WEOOct2026all.xlsx
+PASS: Configured vintage — October 2026
+PASS: Configured worksheet — Countries
+PASS: Country universe — 20 countries; exact membership=True
+PASS: Indicator universe — 11 indicators; exact membership=True
+PASS: Unique configured WEO codes — 11 unique codes
+PASS: Configured transformations — All are None
+PASS: Source year coverage — 52 years; expected 1980–2031
+PASS: Source country-indicator uniqueness — 0 duplicate source rows
+PASS: Source country-indicator coverage — 220 rows; 220 unique pairs
+PASS: Processed key uniqueness — 0 duplicate keys
+PASS: Processed row count — Expected 11,440; observed 11,440
+PASS: Processed country universe — 20 countries
+PASS: Processed indicator universe — 11 codes
+PASS: Processed year universe — 52 years
+PASS: Processed metadata matches YAML — 0 mismatches
+PASS: Source/output key reconciliation — Missing=0; extra=0
+PASS: Raw source value equivalence — 11,440 matches; 0 mismatches
+PASS: Numeric value reconciliation — 11,440 matches; 0 mismatches
+PASS: Non-numeric coercion behaviour — 0 unexpected anomalies
+
+Checks: 21
+Failures: 0
+Warnings: 17
+
+FINAL DISPOSITION: PASS WITH QUALIFICATIONS
+
+SCOPE LIMITATIONS
+----------------------------------------------------------------------------
+1. Does not establish the economic accuracy of IMF observations.
+2. Does not explain why source observations are missing.
+3. Does not validate actual, estimate or projection labels.
+4. Does not validate downstream models or causal interpretations.
+5. Does not treat analyst-supplied metadata as IMF source metadata.
+6. Does not modify source data, configuration or existing reports.

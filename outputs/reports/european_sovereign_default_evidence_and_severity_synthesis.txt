@@ -1,0 +1,302 @@
+EUROPEAN SOVEREIGN DEFAULT EVIDENCE AND SEVERITY SYNTHESIS
+========================================================================================
+
+Report type: Consolidated evidence synthesis and presentation layer
+Generated UTC: 2026-11-27 17:29:38
+Peer universe: 20 European countries
+Underlying audits and source datasets: preserved; not rebuilt or modified
+
+1. EXECUTIVE FINDINGS
+----------------------------------------------------------------------------------------
+This assessment consolidates four distinct evidence perspectives: annual affected-debt
+exposure (BoC-BoE), restructuring-process records (Kiel), instrument-level restructuring
+and NPV evidence (ESM), and a historical stress-event registry with explicit event adjudication.
+
+Country-level primary classification: 1 country with classified episode evidence,
+12 with contextual stress events only, and 7 with no match in the current
+evidence inputs. These are evidence-availability classifications, not a definitive historical
+census of sovereign defaults.
+
+Contractual payment-default proof: 20/20 countries are marked
+NOT_ASSESSED_FROM_CURRENT_INPUTS. The current evidence pack therefore does not support
+a 20-country determination of whether contractual payments were missed.
+
+BoC-BoE: 158 positive annual country-year observations across 7
+directly matched countries, from 455 annual observations in those countries.
+These observations measure affected-debt exposure, not independent default events or
+realised creditor losses.
+
+Kiel: 12 peer restructuring-process cases across Greece, Poland and Romania.
+These are foreign-private-creditor process records, not a comprehensive default census.
+
+ESM: 2 Greek PSI instruments linked to 1 canonical
+episode. The amount-weighted NPV result is indicative only; economic comparability and
+non-overlap of reported instrument amounts have not been established.
+
+Central conclusion: the sources provide complementary evidence, but their observation units,
+creditor scopes, time precision and valuation constructs are not interchangeable. No composite
+severity score, country ranking, or comprehensive default count is justified.
+
+2. SCOPE AND COUNTRY UNIVERSE
+----------------------------------------------------------------------------------------
+Country universe is the explicitly configured 20-country European peer set:
+AUT, BEL, CHE, CZE, DEU, DNK, ESP, FIN, FRA, GBR, GRC, HUN, IRL, ITA, NLD, NOR, POL, PRT, ROU, SWE
+
+Primary classification counts:
+- CLASSIFIED_EPISODE_EVIDENCE_PRESENT: 1
+- CONTEXTUAL_STRESS_EVENTS_ONLY: 12
+- NO_MATCH_IN_CURRENT_EVIDENCE_INPUTS: 7
+
+Interpretation:
+- Classified episode evidence identifies the Greek PSI restructuring episode.
+- Contextual stress records include banking crises and/or official financial assistance.
+- No-match means no match in the current evidence inputs; it does not mean no historical default.
+- The payment-default proof assessment is not completed for any country in this peer set.
+
+3. COUNTRY-LEVEL EVIDENCE MATRIX
+----------------------------------------------------------------------------------------
+Primary status, registry events, BoC-BoE coverage, Kiel cases and ESM records are shown
+separately. A source match in one column does not automatically change another classification.
+
+ISO3 | Country | Primary evidence | Registry events | BoC-BoE | Positive years | Kiel cases | ESM records | Payment-default proof
+------------------------------------------------------------------------------------------------------------------------------------------------------
+AUT | Austria | CONTEXTUAL_STRESS_EVENTS_ONLY | 1 | NO_DIRECT_MATCH | 0 | 0 | 0 | NOT_ASSESSED_FROM_CURRENT_INPUTS
+BEL | Belgium | NO_MATCH_IN_CURRENT_EVIDENCE_INPUTS | 0 | NO_DIRECT_MATCH | 0 | 0 | 0 | NOT_ASSESSED_FROM_CURRENT_INPUTS
+CHE | Switzerland | NO_MATCH_IN_CURRENT_EVIDENCE_INPUTS | 0 | NO_DIRECT_MATCH | 0 | 0 | 0 | NOT_ASSESSED_FROM_CURRENT_INPUTS
+CZE | Czech Republic | NO_MATCH_IN_CURRENT_EVIDENCE_INPUTS | 0 | NO_DIRECT_MATCH | 0 | 0 | 0 | NOT_ASSESSED_FROM_CURRENT_INPUTS
+DEU | Germany | CONTEXTUAL_STRESS_EVENTS_ONLY | 1 | NO_DIRECT_MATCH | 0 | 0 | 0 | NOT_ASSESSED_FROM_CURRENT_INPUTS
+DNK | Denmark | NO_MATCH_IN_CURRENT_EVIDENCE_INPUTS | 0 | NO_DIRECT_MATCH | 0 | 0 | 0 | NOT_ASSESSED_FROM_CURRENT_INPUTS
+ESP | Spain | CONTEXTUAL_STRESS_EVENTS_ONLY | 1 | NO_DIRECT_MATCH | 0 | 0 | 0 | NOT_ASSESSED_FROM_CURRENT_INPUTS
+FIN | Finland | CONTEXTUAL_STRESS_EVENTS_ONLY | 1 | NO_DIRECT_MATCH | 0 | 0 | 0 | NOT_ASSESSED_FROM_CURRENT_INPUTS
+FRA | France | CONTEXTUAL_STRESS_EVENTS_ONLY | 1 | NO_DIRECT_MATCH | 0 | 0 | 0 | NOT_ASSESSED_FROM_CURRENT_INPUTS
+GBR | United Kingdom | NO_MATCH_IN_CURRENT_EVIDENCE_INPUTS | 0 | DIRECT_MATCH | 44 | 0 | 0 | NOT_ASSESSED_FROM_CURRENT_INPUTS
+GRC | Greece | CLASSIFIED_EPISODE_EVIDENCE_PRESENT | 6 | DIRECT_MATCH | 10 | 1 | 2 | NOT_ASSESSED_FROM_CURRENT_INPUTS
+HUN | Hungary | CONTEXTUAL_STRESS_EVENTS_ONLY | 2 | DIRECT_MATCH | 16 | 0 | 0 | NOT_ASSESSED_FROM_CURRENT_INPUTS
+IRL | Ireland | CONTEXTUAL_STRESS_EVENTS_ONLY | 2 | DIRECT_MATCH | 1 | 0 | 0 | NOT_ASSESSED_FROM_CURRENT_INPUTS
+ITA | Italy | CONTEXTUAL_STRESS_EVENTS_ONLY | 1 | NO_DIRECT_MATCH | 0 | 0 | 0 | NOT_ASSESSED_FROM_CURRENT_INPUTS
+NLD | Netherlands | NO_MATCH_IN_CURRENT_EVIDENCE_INPUTS | 0 | NO_DIRECT_MATCH | 0 | 0 | 0 | NOT_ASSESSED_FROM_CURRENT_INPUTS
+NOR | Norway | CONTEXTUAL_STRESS_EVENTS_ONLY | 1 | NO_DIRECT_MATCH | 0 | 0 | 0 | NOT_ASSESSED_FROM_CURRENT_INPUTS
+POL | Poland | CONTEXTUAL_STRESS_EVENTS_ONLY | 1 | DIRECT_MATCH | 39 | 8 | 0 | NOT_ASSESSED_FROM_CURRENT_INPUTS
+PRT | Portugal | CONTEXTUAL_STRESS_EVENTS_ONLY | 2 | DIRECT_MATCH | 1 | 0 | 0 | NOT_ASSESSED_FROM_CURRENT_INPUTS
+ROU | Romania | CONTEXTUAL_STRESS_EVENTS_ONLY | 1 | DIRECT_MATCH | 47 | 3 | 0 | NOT_ASSESSED_FROM_CURRENT_INPUTS
+SWE | Sweden | NO_MATCH_IN_CURRENT_EVIDENCE_INPUTS | 0 | NO_DIRECT_MATCH | 0 | 0 | 0 | NOT_ASSESSED_FROM_CURRENT_INPUTS
+
+Country-table interpretation:
+- The United Kingdom has 65 BoC-BoE annual observations but remains in the primary
+  no-match category. The exposure series is a separate evidence stream and does not, by
+  itself, establish a registry-classified episode or contractual payment default.
+- BoC-BoE direct matches are Greece, Hungary, Ireland, Poland, Portugal, Romania and the UK.
+- Kiel peer cases occur in Greece, Poland and Romania.
+- ESM severity records in the current classified output are confined to Greece.
+- The 7 countries with no current registry event are Belgium, Switzerland, Czech Republic,
+  Denmark, the UK, the Netherlands and Sweden. This is not evidence of no default.
+
+4. EVENT REGISTRY AND ADJUDICATION
+----------------------------------------------------------------------------------------
+Registry reconciliation:
+- Registry event records: 21
+- Unique event IDs: 21
+- Countries represented: 13
+- Banking-crisis records: 13
+- Financial-assistance records: 6
+- Sovereign-restructuring records: 2
+- Explicit sovereign-default records: 0
+
+The two sovereign-restructuring records relate to the Greek PSI episode. A recorded
+restructuring is not automatically proof that a contractual payment was missed. Similarly,
+financial assistance and systemic banking crises are contextual stress evidence, not
+sovereign-default proof.
+
+All registry records being marked verified/included means the registry entries passed their
+record-level verification/inclusion criteria. It does not independently prove payment default.
+The adjudication uses existing registry fields and does not independently verify new historical
+evidence.
+
+5. BOC-BOE: ANNUAL AFFECTED-DEBT EXPOSURE
+----------------------------------------------------------------------------------------
+Peer countries assessed: 20; direct matches: 7; no direct match: 13.
+Annual observations across directly matched countries: 455.
+Positive annual country-year observations: 158.
+
+Country profile (positive annual observations):
+Greece: 10; Hungary: 16; Ireland: 1; Poland: 39; Portugal: 1; Romania: 47; United Kingdom: 44.
+
+These positive observations represent annual debt-in-default stocks/exposures. Persistent
+exposures can recur across consecutive years, so the observations are not independent events.
+Annual values must not be summed as unique defaulted debt or cumulative creditor losses.
+
+Coverage and reliability qualifications:
+- 13 peer countries have no direct BoC-BoE country-label match.
+- Czech predecessor-only attribution remains unresolved; predecessor observations are not
+  automatically attributed to the modern Czech Republic.
+- Creditor and instrument components are frequently missing; the composition audit found
+  no fully complete component observations in the inspected 158-observation extract.
+- Missing components are not zero. Component availability does not prove completeness,
+  additivity, exclusivity or reconciliation to total exposure.
+- Ireland and Portugal each have one positive observation; percentages based on that
+  denominator should not be interpreted as robust coverage estimates.
+- The official reliability score is a subjective country-level ordinal assessment, not a
+  probability, annual score or component-specific completeness measure.
+- Amounts are nominal USD exposure measures, not realised creditor losses.
+
+6. KIEL: RESTRUCTURING-PROCESS EVIDENCE
+----------------------------------------------------------------------------------------
+Peer records: 12 across three countries.
+- Greece: 1 case; strict and weak preemptive flags both present; default date missing.
+- Poland: 8 cases, all source-coded post-default.
+- Romania: 3 cases; two weak-preemptive flags and one post-default flag.
+
+Kiel records restructuring processes involving foreign private creditors. It is not a complete
+census of sovereign defaults and does not cover every domestic or official-creditor restructuring.
+A source-coded post-default flag is not independent verification of contractual payment default.
+
+Source-wide data-quality qualifications:
+- Main sheet contains 197 observed cases; README reports 196.
+- 60 missing default dates; 41 imprecise start-date flags; 2 chronology inversions.
+- Strict and weak preemptive flags overlap in 33 cases and must remain separate raw flags.
+- No record for the other 17 peer countries is not evidence of no default.
+- Ongoing cases on the separate worksheet are excluded from the completed main-sheet count.
+
+7. ESM: GREEK PSI INSTRUMENT-LEVEL SEVERITY CASE STUDY
+----------------------------------------------------------------------------------------
+Canonical episode: EU_SOV_GRC_PSI_2011_2012
+Country: Greece
+Episode dates: 2011-10-01 to 2012-03-01
+Instrument records: 2
+Instrument-reported amount sum: USD 250,510 million
+Raw NPV loss fractions: 0.564 and 0.5585 (56.4% and 55.85%).
+Amount-weighted NPV loss: 55.868881% (indicative).
+Indicative weighted NPV-loss amount: USD 139,957.135 million.
+
+Instrument terms recorded:
+- Guaranteed bonds: face-value reduction recorded, coupon changed, NPV loss recorded.
+- Government bonds: face-value reduction recorded, maturity changed, coupon changed,
+  and NPV loss recorded.
+
+Interpretive safeguards:
+- The two instruments link to one canonical episode; do not count them as two episodes.
+- The amount sum is arithmetic over reported instrument amounts, not verified unique debt.
+- Non-overlapping claims and compatible valuation bases have not been established.
+- The weighted NPV and implied amount are indicative calculations, not verified aggregate
+  creditor losses, cash losses or unique creditor claims.
+- Binary face-value reduction flags do not provide a percentage haircut.
+- Missing NPV evidence elsewhere in the source is not zero loss.
+- Exact-date temporal overlap and compatible registry evidence support candidate linkage,
+  but temporal overlap alone is not independent proof of event identity.
+
+ESM integrity results:
+- 29 tests: 25 PASS, 0 FAIL, 1 NOT_VERIFIABLE, 1 CALCULATED, 1 NOT_AVAILABLE,
+  and 1 UNRESOLVED.
+- Economic comparability of instrument amounts: NOT_VERIFIABLE.
+- Indicative weighted NPV-loss amount: CALCULATED, with limitations.
+- Percentage face-value haircut: NOT_AVAILABLE.
+- Temporal meaning of the restructuring indicator: UNRESOLVED.
+
+The ESM README defines the disputed temporal field as pre-default, while the worksheet
+header labels it post-default. Raw values are retained, but the field is excluded from
+interpretation and classification until the contradiction is resolved.
+
+8. CROSS-SOURCE COMPARABILITY
+----------------------------------------------------------------------------------------
+BoC-BoE, ESM and Kiel measure different constructs and have different observation units:
+- BoC-BoE: annual country-year affected-debt exposure.
+- ESM: instrument-level domestic-law debt restructuring/default evidence and reported NPV.
+- Kiel: restructuring-process cases involving foreign private creditors.
+
+Pairwise assessment:
+- BoC-BoE vs ESM: complementary constructs, conditionally linkable.
+- BoC-BoE vs Kiel: complementary constructs, conditionally linkable.
+- ESM vs Kiel: overlapping subject matter, different coverage universes.
+
+Any record-level linkage requires, as applicable, country identity, date precision, creditor
+class, instrument/debt type, legal scope, process identity, claim scope and valuation basis.
+Country-year overlap alone does not prove that two records describe the same event or debt.
+
+Independence across sources is NOT ESTABLISHED. Different database names do not prove
+independent corroboration; underlying source overlap has not been ruled out record by record.
+No synthetic event count or composite severity score is produced.
+
+9. DATA QUALITY, UNRESOLVED ISSUES AND LIMITATIONS
+----------------------------------------------------------------------------------------
+1. Payment-default proof remains unassessed for all 20 countries.
+2. The registry contains no explicit sovereign-default event labels in the current extract.
+3. The Kiel README/main-sheet case-count discrepancy (196 vs 197) remains disclosed.
+4. Kiel date missingness, imprecision, chronology inversions and overlapping flags remain.
+5. ESM amount comparability and non-overlap of claims are not verified.
+6. ESM face-value haircut percentage is unavailable from binary indicators.
+7. ESM pre-/post-default temporal-field definition remains unresolved.
+8. BoC-BoE creditor/instrument component completeness is limited.
+9. Historical predecessor attribution is unresolved for Czechia and is not reassigned.
+10. Cross-source independence and event-level corroboration are not established.
+
+These limitations are substantive. They constrain what can be concluded; they should not be
+removed through imputation, forced matching, source aggregation or unsupported ranking.
+
+10. CONCLUSIONS: WHAT THE EVIDENCE DOES AND DOES NOT SUPPORT
+----------------------------------------------------------------------------------------
+Supported:
+- One Greek PSI restructuring episode with two traceable instruments and source-reported NPV.
+- 12 contextual-stress countries with registry-recorded stress events.
+- 158 positive BoC-BoE annual exposure observations across seven directly matched countries.
+- 12 Kiel restructuring-process cases across Greece, Poland and Romania.
+- A reproducible, country-keyed 20-country evidence matrix and modular audit trail.
+
+Not supported:
+- A definitive 20-country historical sovereign-default census.
+- A finding that the seven no-match countries had no sovereign defaults.
+- A finding that all 12 contextual-stress countries experienced sovereign payment default.
+- Contractual payment-default proof for any country based solely on this evidence pack.
+- A country-level severity ranking or composite severity score.
+- Treating affected-debt exposure as realised creditor loss.
+- Treating the weighted Greek NPV calculation as verified aggregate creditor loss.
+- Treating separate datasets as independent corroboration without record-level provenance.
+
+11. PRIORITIES FOR ANY FUTURE EVIDENCE EXPANSION
+----------------------------------------------------------------------------------------
+1. Define the target default construct explicitly: missed contractual payment, distressed
+   restructuring, or a broader operational default/distress definition.
+2. Obtain primary documentation for payment obligations, missed payments, grace periods,
+   acceleration, exchange terms and creditor treatment where payment-default proof is needed.
+3. Resolve the ESM temporal-field contradiction from authoritative documentation.
+4. Establish instrument-level claim scope and valuation comparability before aggregating
+   reported amounts or NPV losses.
+5. Resolve the Kiel README/main-sheet discrepancy and preserve source date/flag uncertainty.
+6. Improve historical country-code and predecessor-state mapping without silently reallocating
+   observations to successor states.
+7. Establish source provenance and record-level independence before claiming corroboration.
+
+12. REPRODUCIBILITY AND SOURCE REGISTER
+----------------------------------------------------------------------------------------
+This synthesis is a new presentation-layer report generated from the existing processed
+country matrix and nine existing audit reports. It does not rebuild source datasets, rerun
+the underlying audits, modify the historical registry, impute missing values or merge source
+records into a synthetic event count.
+
+Input file SHA-256 hashes:
+eab6a530caf1396b64c8eaf387e7d8b53e23b81bc1dfcd38237ef24dfd37443f  outputs/reports/europe_sovereign_default_evidence_classification.txt
+3705a3799dc3f363be8e465e3be920f494da2e03a77f5169c2a2b052c38e4c43  outputs/reports/europe_sovereign_default_event_adjudication.txt
+3f9c9726debd566636c03d067940d67f3b78daf52e014c516b248d069a5c4825  outputs/reports/europe_sovereign_default_coverage_audit.txt
+33106f6207c0aca519572aa580f3014ab9526193e99949b5a1f6c6f35778f95a  outputs/reports/europe_sovereign_default_severity_audit.txt
+3a1783f613af1772bde3f0a1d03b418645b1e98dbd4879a541331c647ddf5741  outputs/reports/europe_sovereign_default_severity_integrity_audit.txt
+be4ecc31c542fca073acc9b70bc6c9b720e45ab695e42c2e2a7d39021bbf5222  outputs/reports/europe_sovereign_default_cross_source_comparability.txt
+5411aaf71ddf4a7faa380d0e11d26bba3e8af80c33f93a9badfbee33839f1238  outputs/reports/kiel_europe_peer_coverage_audit.txt
+bd4bfa238e2e626eabf674bf6f357350f027035d4f3a5b3cc2d1682a2239c5fe  outputs/reports/boc_boe_europe_integrated_coverage.txt
+2cc2ab19558802acfffaf56c5861136dd83f28b70b52d7d1fec7f52fbef1f6a0  outputs/reports/boc_boe_europe_positive_default_observations.txt
+979971c810e09e1d03c4d36bee4753a26c871623c89036dfe377bc1a2abdbffa  data/processed/europe_sovereign_default_evidence_coverage_matrix.csv
+
+Country matrix reconciliation performed during synthesis build:
+- Country rows: 20; unique ISO3 keys: 20.
+- Primary classification: 1 classified / 12 contextual / 7 no-match.
+- Payment-default proof not assessed: 20/20.
+- BoC-BoE: 7 direct matches; 455 annual observations; 158 positive.
+- Kiel peer cases: 12.
+- ESM instrument records: 2; episode records: 1.
+- Registry event records: 21.
+
+Build controls:
+- All ten source-file hashes matched the pre-build baseline.
+- Country matrix contains 20 rows and 20 unique ISO3 keys.
+- Key aggregate reconciliations passed before report creation.
+- Output target was confirmed absent before writing.
+
+END OF REPORT

@@ -1,0 +1,39 @@
+INDEPENDENT WEO PERIOD CLASSIFICATION AUDIT
+====================================================
+
+INPUT SHA-256
+Original WEO workbook: 2aa4f70a05931197b41ed7e0202dc56eee8d816858ac14521e4f8f5dbc38696c
+Classified candidate: 3e10e52a3ca7d51086b294f834df8f3d3424534377853930fc73a1122736d83c
+Staged registry: c9c6ca89ee4dbd735f85f132548982baf5e7aab46ce9d4a54544b8c4faf4b250
+
+SOURCE REGISTRY RECONCILIATION
+Original workbook target pairs: 220
+Staged registry pairs: 220
+Pair reconciliation: 220/220 matched
+Latest actual year: 220/220 matched
+Derived cutoff year: 220/220 matched
+Historical data source: 220/220 matched
+Country update date: 220/220 matched
+
+OBSERVATION AUDIT
+Input observations: 11440
+Countries: 20
+Indicators: 11
+Country-indicator pairs: 220
+Complete annual sequences: 220/220
+Observation year range: 1980-2031
+At or before latest actual: 10114
+After latest actual: 1326
+Genuine blank numeric values: 574
+Genuine blank raw values: 574
+Malformed nonblank numeric values: 0
+Numeric/raw parsed value mismatches: 0
+Missing values after cutoff: 0
+Cutoff-year observations: 220
+Row-level classification mismatches: 0
+
+All structural, source-registry, metadata, classification, sequence and missingness checks passed.
+Pre-cutoff status is not independent verification of observations.
+HISTORICAL_DATA_SOURCE is an institutional source category, not observation-level provenance.
+COUNTRY_UPDATE_DATE is country-level metadata, not an observation-level revision date.
+Post-cutoff observations are not divided into estimates and projections.

@@ -1,0 +1,4 @@
+indicator_code,indicator_name,total_records,available_values,missing_values,missing_percentage
+BCA_NGDPD,current_account_balance_pct_gdp,919,904,15,1.63
+TM_RPCH,imports_volume_growth_pct,919,884,35,3.81
+TX_RPCH,exports_volume_growth_pct,919,884,35,3.81

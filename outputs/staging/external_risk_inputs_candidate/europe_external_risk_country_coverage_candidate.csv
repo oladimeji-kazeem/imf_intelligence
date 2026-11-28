@@ -1,0 +1,61 @@
+iso,country,indicator_code,indicator_name,first_year,last_year,total_records,available_values,missing_values,latest_actual_year,historical_data_source,country_update_date,missing_percentage
+AUT,Austria,BCA_NGDPD,current_account_balance_pct_gdp,1980,2024,45,45,0.0,2024,Central Bank,2026-09-24,0.0
+AUT,Austria,TM_RPCH,imports_volume_growth_pct,1980,2024,45,45,0.0,2024,Central Bank,2026-09-24,0.0
+AUT,Austria,TX_RPCH,exports_volume_growth_pct,1980,2024,45,45,0.0,2024,Central Bank,2026-09-24,0.0
+BEL,Belgium,BCA_NGDPD,current_account_balance_pct_gdp,1980,2025,46,46,0.0,2025,Central Bank,2026-09-24,0.0
+BEL,Belgium,TM_RPCH,imports_volume_growth_pct,1980,2025,46,46,0.0,2025,Central Bank,2026-09-24,0.0
+BEL,Belgium,TX_RPCH,exports_volume_growth_pct,1980,2025,46,46,0.0,2025,Central Bank,2026-09-24,0.0
+CHE,Switzerland,BCA_NGDPD,current_account_balance_pct_gdp,1980,2025,46,46,0.0,2025,Central Bank,2026-09-25,0.0
+CHE,Switzerland,TM_RPCH,imports_volume_growth_pct,1980,2025,46,46,0.0,2025,Other,2026-09-25,0.0
+CHE,Switzerland,TX_RPCH,exports_volume_growth_pct,1980,2025,46,46,0.0,2025,Other,2026-09-25,0.0
+CZE,Czech Republic,BCA_NGDPD,current_account_balance_pct_gdp,1980,2025,46,31,15.0,2025,National Statistics Office,2026-09-23,32.61
+CZE,Czech Republic,TM_RPCH,imports_volume_growth_pct,1980,2025,46,30,16.0,2025,National Statistics Office,2026-09-23,34.78
+CZE,Czech Republic,TX_RPCH,exports_volume_growth_pct,1980,2025,46,30,16.0,2025,National Statistics Office,2026-09-23,34.78
+DEU,Germany,BCA_NGDPD,current_account_balance_pct_gdp,1980,2025,46,46,0.0,2025,Central Bank,2026-09-30,0.0
+DEU,Germany,TM_RPCH,imports_volume_growth_pct,1980,2025,46,46,0.0,2025,Central Bank,2026-09-30,0.0
+DEU,Germany,TX_RPCH,exports_volume_growth_pct,1980,2025,46,46,0.0,2025,Central Bank,2026-09-30,0.0
+DNK,Denmark,BCA_NGDPD,current_account_balance_pct_gdp,1980,2025,46,46,0.0,2025,National Statistics Office,2026-09-24,0.0
+DNK,Denmark,TM_RPCH,imports_volume_growth_pct,1980,2025,46,46,0.0,2025,National Statistics Office,2026-09-24,0.0
+DNK,Denmark,TX_RPCH,exports_volume_growth_pct,1980,2025,46,46,0.0,2025,National Statistics Office,2026-09-24,0.0
+ESP,Spain,BCA_NGDPD,current_account_balance_pct_gdp,1980,2025,46,46,0.0,2025,Central Bank,2026-09-25,0.0
+ESP,Spain,TM_RPCH,imports_volume_growth_pct,1980,2025,46,46,0.0,2025,Ministry of Finance or Treasury,2026-09-25,0.0
+ESP,Spain,TX_RPCH,exports_volume_growth_pct,1980,2025,46,46,0.0,2025,Ministry of Finance or Treasury,2026-09-25,0.0
+FIN,Finland,BCA_NGDPD,current_account_balance_pct_gdp,1980,2025,46,46,0.0,2025,National Statistics Office,2026-09-28,0.0
+FIN,Finland,TM_RPCH,imports_volume_growth_pct,1980,2025,46,46,0.0,2025,National Statistics Office,2026-09-28,0.0
+FIN,Finland,TX_RPCH,exports_volume_growth_pct,1980,2025,46,46,0.0,2025,National Statistics Office,2026-09-28,0.0
+FRA,France,BCA_NGDPD,current_account_balance_pct_gdp,1980,2025,46,46,0.0,2025,Central Bank,2026-09-25,0.0
+FRA,France,TM_RPCH,imports_volume_growth_pct,1980,2025,46,46,0.0,2025,National Statistics Office,2026-09-25,0.0
+FRA,France,TX_RPCH,exports_volume_growth_pct,1980,2025,46,46,0.0,2025,National Statistics Office,2026-09-25,0.0
+GBR,United Kingdom,BCA_NGDPD,current_account_balance_pct_gdp,1980,2025,46,46,0.0,2025,National Statistics Office,2026-09-30,0.0
+GBR,United Kingdom,TM_RPCH,imports_volume_growth_pct,1980,2025,46,46,0.0,2025,National Statistics Office,2026-09-30,0.0
+GBR,United Kingdom,TX_RPCH,exports_volume_growth_pct,1980,2025,46,46,0.0,2025,National Statistics Office,2026-09-30,0.0
+GRC,Greece,BCA_NGDPD,current_account_balance_pct_gdp,1980,2025,46,46,0.0,2025,Central Bank,2026-09-25,0.0
+GRC,Greece,TM_RPCH,imports_volume_growth_pct,1980,2025,46,46,0.0,2025,National Statistics Office,2026-09-25,0.0
+GRC,Greece,TX_RPCH,exports_volume_growth_pct,1980,2025,46,46,0.0,2025,National Statistics Office,2026-09-25,0.0
+HUN,Hungary,BCA_NGDPD,current_account_balance_pct_gdp,1980,2025,46,46,0.0,2025,Central Bank,2026-09-10,0.0
+HUN,Hungary,TM_RPCH,imports_volume_growth_pct,1980,2025,46,45,1.0,2025,Central Bank,2026-09-10,2.17
+HUN,Hungary,TX_RPCH,exports_volume_growth_pct,1980,2025,46,45,1.0,2025,Central Bank,2026-09-10,2.17
+IRL,Ireland,BCA_NGDPD,current_account_balance_pct_gdp,1980,2025,46,46,0.0,2025,National Statistics Office,2026-09-25,0.0
+IRL,Ireland,TM_RPCH,imports_volume_growth_pct,1980,2025,46,46,0.0,2025,National Statistics Office,2026-09-25,0.0
+IRL,Ireland,TX_RPCH,exports_volume_growth_pct,1980,2025,46,46,0.0,2025,National Statistics Office,2026-09-25,0.0
+ITA,Italy,BCA_NGDPD,current_account_balance_pct_gdp,1980,2025,46,46,0.0,2025,Central Bank,2026-09-24,0.0
+ITA,Italy,TM_RPCH,imports_volume_growth_pct,1980,2025,46,46,0.0,2025,National Statistics Office,2026-09-24,0.0
+ITA,Italy,TX_RPCH,exports_volume_growth_pct,1980,2025,46,46,0.0,2025,National Statistics Office,2026-09-24,0.0
+NLD,"Netherlands, The",BCA_NGDPD,current_account_balance_pct_gdp,1980,2025,46,46,0.0,2025,Central Bank,2026-09-24,0.0
+NLD,"Netherlands, The",TM_RPCH,imports_volume_growth_pct,1980,2025,46,45,1.0,2025,National Statistics Office,2026-09-24,2.17
+NLD,"Netherlands, The",TX_RPCH,exports_volume_growth_pct,1980,2025,46,45,1.0,2025,National Statistics Office,2026-09-24,2.17
+NOR,Norway,BCA_NGDPD,current_account_balance_pct_gdp,1980,2025,46,46,0.0,2025,National Statistics Office,2026-09-24,0.0
+NOR,Norway,TM_RPCH,imports_volume_growth_pct,1980,2025,46,46,0.0,2025,National Statistics Office,2026-09-24,0.0
+NOR,Norway,TX_RPCH,exports_volume_growth_pct,1980,2025,46,46,0.0,2025,National Statistics Office,2026-09-24,0.0
+POL,"Poland, Republic of",BCA_NGDPD,current_account_balance_pct_gdp,1980,2025,46,46,0.0,2025,Central Bank,2026-09-24,0.0
+POL,"Poland, Republic of",TM_RPCH,imports_volume_growth_pct,1980,2025,46,30,16.0,2025,Central Bank,2026-09-24,34.78
+POL,"Poland, Republic of",TX_RPCH,exports_volume_growth_pct,1980,2025,46,30,16.0,2025,Central Bank,2026-09-24,34.78
+PRT,Portugal,BCA_NGDPD,current_account_balance_pct_gdp,1980,2025,46,46,0.0,2025,Central Bank,2026-09-24,0.0
+PRT,Portugal,TM_RPCH,imports_volume_growth_pct,1980,2025,46,46,0.0,2025,Central Bank,2026-09-24,0.0
+PRT,Portugal,TX_RPCH,exports_volume_growth_pct,1980,2025,46,46,0.0,2025,Central Bank,2026-09-24,0.0
+ROU,Romania,BCA_NGDPD,current_account_balance_pct_gdp,1980,2025,46,46,0.0,2025,Central Bank,2026-09-25,0.0
+ROU,Romania,TM_RPCH,imports_volume_growth_pct,1980,2025,46,46,0.0,2025,National Statistics Office,2026-09-25,0.0
+ROU,Romania,TX_RPCH,exports_volume_growth_pct,1980,2025,46,46,0.0,2025,National Statistics Office,2026-09-25,0.0
+SWE,Sweden,BCA_NGDPD,current_account_balance_pct_gdp,1980,2025,46,46,0.0,2025,National Statistics Office,2026-09-25,0.0
+SWE,Sweden,TM_RPCH,imports_volume_growth_pct,1980,2025,46,45,1.0,2025,Central Bank,2026-09-25,2.17
+SWE,Sweden,TX_RPCH,exports_volume_growth_pct,1980,2025,46,45,1.0,2025,Central Bank,2026-09-25,2.17

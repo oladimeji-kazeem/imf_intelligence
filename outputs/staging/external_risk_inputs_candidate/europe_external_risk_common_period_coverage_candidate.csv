@@ -1,0 +1,4 @@
+indicator_code,indicator_name,total_records,countries,available_values,missing_values,distinct_years,duplicate_country_year_keys,common_start_year,common_end_year,expected_records,balanced_numeric
+BCA_NGDPD,current_account_balance_pct_gdp,100,20,100,0.0,5,0,2020,2024,100,True
+TM_RPCH,imports_volume_growth_pct,100,20,100,0.0,5,0,2020,2024,100,True
+TX_RPCH,exports_volume_growth_pct,100,20,100,0.0,5,0,2020,2024,100,True

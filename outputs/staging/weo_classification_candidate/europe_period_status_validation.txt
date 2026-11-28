@@ -1,0 +1,19 @@
+WEO PERIOD CLASSIFICATION VALIDATION
+====================================
+Workbook: WEOOct2026all.xlsx
+Input observations: 11440
+Output observations: 11440
+Countries: 20
+Indicators: 11
+Country-indicator pairs: 220
+Output columns: 21
+At or before latest actual: 10114
+After latest actual: 1326
+Missing numeric values: 574
+Cutoff-year observations: 220
+
+All structural, metadata, classification and missingness checks passed.
+Pre-cutoff status is not independent verification of observations.
+Post-cutoff observations are not divided into estimates and projections.
+HISTORICAL_DATA_SOURCE is an institutional source category, not observation-level provenance.
+COUNTRY_UPDATE_DATE is country-level metadata, not an observation-level revision date.

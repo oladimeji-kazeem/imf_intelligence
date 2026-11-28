@@ -1,0 +1,25 @@
+MODELLING DATASET CANDIDATE VALIDATION
+======================================
+Input: outputs\staging\weo_classification_candidate\europe_weo_classified_candidate.csv
+Input SHA256: 3e10e52a3ca7d51086b294f834df8f3d3424534377853930fc73a1122736d83c
+Input rows: 11440
+Countries: 20
+Indicators: 11
+Country-indicator pairs: 220
+Historical panel rows: 10114
+Historical observed rows: 9540
+Historical missing values: 574
+After latest actual rows: 1326
+After latest actual missing values: 0
+Classification: source country-indicator latest-actual cutoff
+No estimates/projections subdivision has been applied.
+Pre-cutoff status does not independently verify each observation.
+Source category is institutional metadata, not observation-level provenance.
+Country update date is country-level metadata, not an observation-level revision date.
+
+Written dataset counts:
+europe_historical_panel_candidate.csv: 10114
+europe_historical_observed_candidate.csv: 9540
+europe_after_latest_actual_candidate.csv: 1326
+
+PRODUCTION DATASETS AND REPORTS WERE NOT MODIFIED.

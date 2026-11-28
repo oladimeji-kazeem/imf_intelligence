@@ -1,0 +1,44 @@
+BOC-BOE EUROPE INTEGRATED COVERAGE BUILD
+========================================================================
+Build timestamp UTC: 2026-11-27T16:37:48Z
+
+INPUT FILE SHA256
+reliability: 2983dc333cb8ceb7d35d40d613e7eafb1dbd38c7a424e9f24855fbcdd587309e
+peers: 2a9300f00ff81eacd56eeff08346a8b7e82808d82934e93ead678d2786df0c71
+series: 5b9e508c280fff6957fb6bf1dea8cc1decaa5619d9725754ce1040ce59df71f8
+components: 8924b3a1905f1417c39f63dbf90af6ad3d70186d0b44d83efbac1bc509a8fe61
+summary: a9dbe5470b413b3853505432575c55a34d3fce677dd57456aa603454d001b235
+
+OUTPUTS
+Country coverage rows: 20
+Component detail rows: 84
+
+COVERAGE
+Direct matches: 7
+No direct match: 13
+The 13 unmatched countries retain null BoC-BoE-specific measures.
+Czech Republic is flagged as historical-predecessor attribution unresolved.
+
+VALIDATION
+All seven direct-country total-series reconciliations passed.
+All 84 component denominator and arithmetic checks passed.
+All 20 country keys are unique.
+All 84 country-component keys are unique.
+All 12 expected component names were present.
+
+INTERPRETATION
+The official reliability score is a subjective country-level ordinal assessment.
+It is not a probability, annual score, or component-specific completeness measure.
+Total-series availability is measured over calendar-year observations.
+Component availability is conditional on positive total-debt observations.
+Ireland and Portugal each have only one positive observation; their component
+availability percentages therefore have a denominator of one.
+Missing component values are not interpreted as zero.
+Component availability does not establish economic completeness, additivity,
+exclusivity, or reconciliation to total debt-in-default.
+Annual positive observations are not necessarily independent default events.
+Debt-in-default stocks are exposures, not realised creditor losses.
+No composite reliability score or country ranking is calculated.
+No direct match is not evidence of no historical sovereign default.
+
+BUILD STATUS: PASS

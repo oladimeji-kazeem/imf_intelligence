@@ -1,0 +1,305 @@
+from pathlib import Path
+import sys
+import pandas as pd
+
+ROOT = Path(__file__).resolve().parents[2]
+
+INPUT = ROOT / "outputs/staging/weo_classification_candidate/europe_weo_classified_candidate.csv"
+REGISTRY = ROOT / "outputs/staging/weo_classification_candidate/europe_period_status_cutoff_registry.csv"
+OUTPUT_DIR = ROOT / "outputs/staging/weo_classification_audit_candidate"
+
+EXPECTED_ROWS = 11440
+EXPECTED_COUNTRIES = 20
+EXPECTED_INDICATORS = 11
+EXPECTED_PAIRS = 220
+EXPECTED_MISSING = 574
+EXPECTED_START_YEAR = 1980
+EXPECTED_END_YEAR = 2031
+
+STATUS_BEFORE = "at_or_before_latest_actual"
+STATUS_AFTER = "after_latest_actual"
+
+
+def fail(message):
+    raise SystemExit(f"VALIDATION FAILURE: {message}")
+
+
+def main():
+    if not INPUT.exists():
+        fail(f"Classified candidate not found: {INPUT}")
+
+    if not REGISTRY.exists():
+        fail(f"Cutoff registry not found: {REGISTRY}")
+
+    if OUTPUT_DIR.exists():
+        fail(
+            f"Audit staging directory already exists: {OUTPUT_DIR}. "
+            "Inspect it before taking any further action."
+        )
+
+    print("Loading validated staged classification and registry...")
+    df = pd.read_csv(INPUT)
+    registry = pd.read_csv(REGISTRY)
+
+    required_data = {
+        "iso", "weo_code", "year", "value", "value_raw",
+        "latest_actual_annual_data", "threshold_type",
+        "latest_actual_year", "historical_data_source",
+        "country_update_date", "period_status",
+        "classification_basis"
+    }
+
+    required_registry = {
+        "iso", "weo_code", "latest_actual_annual_data",
+        "threshold_type", "latest_actual_year",
+        "historical_data_source", "country_update_date"
+    }
+
+    missing_columns = required_data - set(df.columns)
+    if missing_columns:
+        fail(f"Classified dataset missing columns: {sorted(missing_columns)}")
+
+    missing_columns = required_registry - set(registry.columns)
+    if missing_columns:
+        fail(f"Registry missing columns: {sorted(missing_columns)}")
+
+    keys = ["iso", "weo_code", "year"]
+    pairs = ["iso", "weo_code"]
+
+    # 1. Structural integrity
+    if len(df) != EXPECTED_ROWS:
+        fail(f"Expected {EXPECTED_ROWS} observations; found {len(df)}.")
+
+    if df.duplicated(keys).any():
+        fail("Duplicate country-indicator-year observations detected.")
+
+    if registry.duplicated(pairs).any():
+        fail("Duplicate country-indicator registry entries detected.")
+
+    if len(registry) != EXPECTED_PAIRS:
+        fail(f"Expected {EXPECTED_PAIRS} registry entries; found {len(registry)}.")
+
+    if df["iso"].nunique() != EXPECTED_COUNTRIES:
+        fail("Unexpected country count.")
+
+    if df["weo_code"].nunique() != EXPECTED_INDICATORS:
+        fail("Unexpected indicator count.")
+
+    if df[pairs].drop_duplicates().shape[0] != EXPECTED_PAIRS:
+        fail("Unexpected country-indicator pair count.")
+
+    df["year"] = pd.to_numeric(df["year"], errors="coerce")
+    df["latest_actual_year"] = pd.to_numeric(
+        df["latest_actual_year"], errors="coerce"
+    )
+    registry["latest_actual_year"] = pd.to_numeric(
+        registry["latest_actual_year"], errors="coerce"
+    )
+
+    if df[["year", "latest_actual_year"]].isna().any().any():
+        fail("Missing or non-numeric observation year or cutoff year.")
+
+    if df["year"].min() != EXPECTED_START_YEAR:
+        fail("Unexpected minimum observation year.")
+
+    if df["year"].max() != EXPECTED_END_YEAR:
+        fail("Unexpected maximum observation year.")
+
+    pair_counts = df.groupby(pairs).size()
+    if not pair_counts.eq(52).all():
+        fail("Not every country-indicator pair contains exactly 52 years.")
+
+    if not registry["threshold_type"].eq("NUMERIC_YEAR").all():
+        fail("Unexpected threshold type in registry.")
+
+    if registry["latest_actual_year"].isna().any():
+        fail("Missing cutoff year in registry.")
+
+    for column in ["historical_data_source", "country_update_date"]:
+        if registry[column].isna().any():
+            fail(f"Missing registry metadata: {column}")
+
+    # 2. Independently reconcile observation metadata with registry
+    registry_cutoffs = registry[
+        pairs + ["latest_actual_year"]
+    ].rename(columns={"latest_actual_year": "registry_cutoff_year"})
+
+    checked = df.merge(
+        registry_cutoffs,
+        on=pairs,
+        how="left",
+        validate="many_to_one",
+        indicator=True
+    )
+
+    if not checked["_merge"].eq("both").all():
+        fail("Some observations have no matching registry entry.")
+
+    cutoff_match = checked["latest_actual_year"].eq(
+        checked["registry_cutoff_year"]
+    )
+
+    if not cutoff_match.all():
+        fail("Observation cutoff metadata differs from registry.")
+
+    # 3. Independently reconstruct the classification
+    checked["expected_status"] = checked["year"].le(
+        checked["registry_cutoff_year"]
+    ).map({
+        True: STATUS_BEFORE,
+        False: STATUS_AFTER
+    })
+
+    mismatches = checked.loc[
+        checked["period_status"] != checked["expected_status"],
+        keys + [
+            "registry_cutoff_year",
+            "period_status",
+            "expected_status"
+        ]
+    ].copy()
+
+    if not mismatches.empty:
+        fail(f"{len(mismatches)} row-level classification mismatches found.")
+
+    # 4. Partition and missingness integrity
+    status_counts = checked["period_status"].value_counts().to_dict()
+
+    if status_counts.get(STATUS_BEFORE, 0) != 10114:
+        fail("Unexpected at-or-before-cutoff record count.")
+
+    if status_counts.get(STATUS_AFTER, 0) != 1326:
+        fail("Unexpected after-cutoff record count.")
+
+    if set(checked["period_status"].dropna().unique()) != {
+        STATUS_BEFORE, STATUS_AFTER
+    }:
+        fail("Unexpected classification categories.")
+
+    checked["value"] = pd.to_numeric(checked["value"], errors="coerce")
+
+    missing_numeric = int(checked["value"].isna().sum())
+    missing_raw = int(checked["value_raw"].isna().sum())
+
+    if missing_numeric != EXPECTED_MISSING:
+        fail(f"Expected {EXPECTED_MISSING} missing numeric values; found {missing_numeric}.")
+
+    if missing_raw != EXPECTED_MISSING:
+        fail(f"Expected {EXPECTED_MISSING} missing raw values; found {missing_raw}.")
+
+    after_missing = int(
+        checked.loc[checked["period_status"] == STATUS_AFTER, "value"].isna().sum()
+    )
+
+    if after_missing != 0:
+        fail(f"Found {after_missing} missing values after cutoff.")
+
+    before_missing = int(
+        checked.loc[checked["period_status"] == STATUS_BEFORE, "value"].isna().sum()
+    )
+
+    if before_missing != EXPECTED_MISSING:
+        fail("Missing values at or before cutoff do not reconcile.")
+
+    cutoff_rows = checked[
+        checked["year"] == checked["registry_cutoff_year"]
+    ]
+
+    if len(cutoff_rows) != EXPECTED_PAIRS:
+        fail("Expected exactly one cutoff-year observation per registry pair.")
+
+    if cutoff_rows["value"].isna().any():
+        fail("Missing numeric value at a cutoff-year observation.")
+
+    if checked["classification_basis"].isna().any():
+        fail("Missing classification basis.")
+
+    # 5. Independently generated reports
+    availability = (
+        checked.groupby("period_status")
+        .agg(
+            total_records=("value", "size"),
+            available_values=("value", "count"),
+            missing_values=("value", lambda x: int(x.isna().sum()))
+        )
+    )
+
+    availability["missing_percentage"] = (
+        availability["missing_values"]
+        / availability["total_records"] * 100
+    ).round(2)
+
+    missing_by_indicator = (
+        checked.assign(is_missing=checked["value"].isna())
+        .groupby(["weo_code", "period_status"])["is_missing"]
+        .sum()
+        .unstack(fill_value=0)
+    )
+
+    threshold_integrity = registry.sort_values(pairs).copy()
+
+    validation_lines = [
+        "INDEPENDENT WEO PERIOD CLASSIFICATION AUDIT",
+        "=" * 48,
+        f"Input observations: {len(checked)}",
+        f"Countries: {checked['iso'].nunique()}",
+        f"Indicators: {checked['weo_code'].nunique()}",
+        f"Country-indicator pairs: {len(registry)}",
+        f"Observation year range: {int(checked['year'].min())}-{int(checked['year'].max())}",
+        f"At or before latest actual: {status_counts[STATUS_BEFORE]}",
+        f"After latest actual: {status_counts[STATUS_AFTER]}",
+        f"Missing numeric values: {missing_numeric}",
+        f"Missing raw values: {missing_raw}",
+        f"Missing values after cutoff: {after_missing}",
+        f"Cutoff-year observations: {len(cutoff_rows)}",
+        f"Row-level classification mismatches: {len(mismatches)}",
+        "",
+        "All structural, registry, classification and missingness checks passed.",
+        "Pre-cutoff status is not independent verification of observations.",
+        "HISTORICAL_DATA_SOURCE is an institutional source category, not observation-level provenance.",
+        "COUNTRY_UPDATE_DATE is country-level metadata, not an observation-level revision date.",
+        "Post-cutoff observations are not divided into estimates and projections.",
+    ]
+
+    # 6. Write only after all validation checks pass
+    OUTPUT_DIR.mkdir(parents=True, exist_ok=False)
+
+    threshold_integrity.to_csv(
+        OUTPUT_DIR / "europe_period_status_cutoff_integrity.csv",
+        index=False
+    )
+
+    availability.to_csv(
+        OUTPUT_DIR / "europe_period_status_availability.csv"
+    )
+
+    missing_by_indicator.to_csv(
+        OUTPUT_DIR / "europe_period_status_missing_by_indicator.csv"
+    )
+
+    mismatches.to_csv(
+        OUTPUT_DIR / "europe_period_status_mismatches.csv",
+        index=False
+    )
+
+    (OUTPUT_DIR / "europe_period_status_audit_validation.txt").write_text(
+        "\n".join(validation_lines) + "\n",
+        encoding="utf-8"
+    )
+
+    print("\nINDEPENDENT AUDIT RESULTS")
+    print("-------------------------")
+    print("\n".join(validation_lines))
+    print("\nStaged audit reports:")
+    for path in sorted(OUTPUT_DIR.iterdir()):
+        print(path)
+
+    print("\nAUDIT STAGING COMPLETED. ORIGINAL AUDIT AND PRODUCTION REPORTS WERE NOT MODIFIED.")
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except Exception as exc:
+        print(f"\nAUDIT ERROR: {exc}", file=sys.stderr)
+        raise
